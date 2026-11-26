@@ -1,0 +1,13 @@
+{
+  "name": "risa-sponsorship-growth-center",
+  "version": "1.0.0",
+  "description": "Sponsorship Growth Center (RISA Labs Growth APM, Challenge B) — dashboard, campaign/task manager and Gemini AI copilot. Korla Vivek Gowtham, 22EC39039.",
+  "author": "Korla Vivek Gowtham (22EC39039)",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node scripts/build-seed.js",
+    "test": "node tests/run-tests.js"
+  }
+}

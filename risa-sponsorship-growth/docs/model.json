@@ -1,0 +1,251 @@
+{
+ "hist": {
+  "warm_brands": 44,
+  "warm_meetings": 36,
+  "warm_opps": 25,
+  "warm_signed": 24,
+  "warm_closed": 25,
+  "cold_brands": 148,
+  "cold_meetings": 24,
+  "cold_opps": 33,
+  "cold_signed": 0,
+  "confirmed": 24,
+  "confirmed_value": 2240000,
+  "cash_value": 2000000,
+  "cash_deals": 20,
+  "median_cycle_days": 10
+ },
+ "base": {
+  "name": "Base",
+  "channels": [
+   {
+    "channel": "Renewals & upsell (last cycle's 24 partners)",
+    "prospects": 24,
+    "conv_rate": 0.75,
+    "conversations": 18,
+    "prop_rate": 0.9,
+    "proposals": 16,
+    "win_rate": 0.65,
+    "signed": 10,
+    "avg_deal": 110000,
+    "signed_value": 1100000,
+    "basis": "renewal rate assumption; deal = hist cash avg \u20b91.0L +10% upsell"
+   },
+   {
+    "channel": "Alumni/partner \"Give-2\" warm intros",
+    "prospects": 30,
+    "conv_rate": 0.85,
+    "conversations": 26,
+    "prop_rate": 0.8,
+    "proposals": 21,
+    "win_rate": 0.7,
+    "signed": 15,
+    "avg_deal": 95000,
+    "signed_value": 1425000,
+    "basis": "hist warm-intro: 8/9 met, 8/9 won \u2192 haircut for scale"
+   },
+   {
+    "channel": "Creator & community referrals",
+    "prospects": 25,
+    "conv_rate": 0.75,
+    "conversations": 19,
+    "prop_rate": 0.75,
+    "proposals": 14,
+    "win_rate": 0.65,
+    "signed": 9,
+    "avg_deal": 85000,
+    "signed_value": 765000,
+    "basis": "hist creator: 15/19 met, 9/9 won; deal \u20b987k"
+   },
+   {
+    "channel": "Inbound partner page",
+    "prospects": 25,
+    "conv_rate": 0.75,
+    "conversations": 19,
+    "prop_rate": 0.6,
+    "proposals": 11,
+    "win_rate": 0.7,
+    "signed": 8,
+    "avg_deal": 95000,
+    "signed_value": 760000,
+    "basis": "hist inbound: 13/17 met, 7/7 won; deal \u20b996k"
+   },
+   {
+    "channel": "Cold outbound \u2014 ICP-only, capped",
+    "prospects": 60,
+    "conv_rate": 0.15,
+    "conversations": 9,
+    "prop_rate": 0.6,
+    "proposals": 5,
+    "win_rate": 0.2,
+    "signed": 1,
+    "avg_deal": 60000,
+    "signed_value": 60000,
+    "basis": "hist cold: 24/148 met, 0/8 closed won \u2192 small hope, capped"
+   }
+  ],
+  "extra_deals": [],
+  "signed": 43,
+  "signed_value": 4110000,
+  "cash_share": 0.8928571428571429,
+  "cash_signed": 3669642.8571428573,
+  "collection_rate": 0.85,
+  "cash_collected": 3119196.4285714286,
+  "prospects": 164,
+  "conversations": 91,
+  "proposals": 67
+ },
+ "stretch": {
+  "name": "Stretch",
+  "channels": [
+   {
+    "channel": "Renewals & upsell (last cycle's 24 partners)",
+    "prospects": 24,
+    "conv_rate": 0.85,
+    "conversations": 20,
+    "prop_rate": 0.9,
+    "proposals": 18,
+    "win_rate": 0.75,
+    "signed": 14,
+    "avg_deal": 120000,
+    "signed_value": 1680000,
+    "basis": "tiered upsell, higher renewal"
+   },
+   {
+    "channel": "Alumni/partner \"Give-2\" warm intros",
+    "prospects": 40,
+    "conv_rate": 0.85,
+    "conversations": 34,
+    "prop_rate": 0.8,
+    "proposals": 27,
+    "win_rate": 0.75,
+    "signed": 20,
+    "avg_deal": 100000,
+    "signed_value": 2000000,
+    "basis": "2 intros from every partner + alumni leads"
+   },
+   {
+    "channel": "Creator & community referrals",
+    "prospects": 30,
+    "conv_rate": 0.8,
+    "conversations": 24,
+    "prop_rate": 0.75,
+    "proposals": 18,
+    "win_rate": 0.7,
+    "signed": 13,
+    "avg_deal": 90000,
+    "signed_value": 1170000,
+    "basis": "more creators onboarded"
+   },
+   {
+    "channel": "Inbound partner page",
+    "prospects": 30,
+    "conv_rate": 0.75,
+    "conversations": 22,
+    "prop_rate": 0.6,
+    "proposals": 13,
+    "win_rate": 0.75,
+    "signed": 10,
+    "avg_deal": 95000,
+    "signed_value": 950000,
+    "basis": "activation case-study content"
+   },
+   {
+    "channel": "Cold outbound \u2014 ICP-only, capped",
+    "prospects": 60,
+    "conv_rate": 0.2,
+    "conversations": 12,
+    "prop_rate": 0.6,
+    "proposals": 7,
+    "win_rate": 0.25,
+    "signed": 2,
+    "avg_deal": 60000,
+    "signed_value": 120000,
+    "basis": "better targeting"
+   }
+  ],
+  "extra_deals": [
+   {
+    "deal": "Title sponsor",
+    "value": 400000
+   },
+   {
+    "deal": "Powered-by partner",
+    "value": 200000
+   }
+  ],
+  "signed": 61,
+  "signed_value": 6520000,
+  "cash_share": 0.8928571428571429,
+  "cash_signed": 5821428.571428572,
+  "collection_rate": 0.92,
+  "cash_collected": 5355714.285714286,
+  "prospects": 184,
+  "conversations": 112,
+  "proposals": 83
+ },
+ "status_quo": {
+  "name": "Status-quo replay of 2025",
+  "signed": 24,
+  "signed_value": 2240000,
+  "cash_signed": 2000000,
+  "collection_rate": 0.75,
+  "cash_collected": 1500000.0
+ },
+ "capacity": {
+  "owners": 4,
+  "weeks": 12,
+  "max_conversations": 160,
+  "base_conversations": 91,
+  "stretch_conversations": 112,
+  "last_signing_for_advance_days_before_event": 10,
+  "proposal_deadline_days_before_event": 20
+ },
+ "bets": [
+  {
+   "name": "Cash-first tiered packages",
+   "impact": 489911,
+   "conf": 0.7,
+   "effort": 1.5,
+   "budget": 10000,
+   "timeline": "Wk 1\u20132 build, live all cycle",
+   "score": 2.29
+  },
+  {
+   "name": "Renewal & upsell sprint",
+   "impact": 834821,
+   "conf": 0.8,
+   "effort": 3,
+   "budget": 25000,
+   "timeline": "Wk 1\u20136",
+   "score": 2.23
+  },
+  {
+   "name": "Alumni & partner \"Give-2\" intro engine",
+   "impact": 1081473,
+   "conf": 0.65,
+   "effort": 4,
+   "budget": 30000,
+   "timeline": "Wk 1\u20139",
+   "score": 1.76
+  },
+  {
+   "name": "Creator & inbound magnet",
+   "impact": 1157366,
+   "conf": 0.55,
+   "effort": 5,
+   "budget": 45000,
+   "timeline": "Wk 2\u20139",
+   "score": 1.27
+  },
+  {
+   "name": "Stalled-deal rescue + capped ICP outbound",
+   "impact": 55781,
+   "conf": 0.3,
+   "effort": 2,
+   "budget": 5000,
+   "timeline": "Weekly, from Wk 3",
+   "score": 0.08
+  }
+ ]
+}

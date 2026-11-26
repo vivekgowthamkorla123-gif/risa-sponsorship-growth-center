@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sponsorship Growth Center · CampusFest</title>
+  <meta name="author" content="Korla Vivek Gowtham (22EC39039)" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23163d36'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='%23f4c95d' font-family='Arial' font-weight='700'>₹</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="side">
+      <div class="brand">
+        <div class="logo">₹</div>
+        <div><div class="brand-t">Sponsorship</div><div class="brand-s">Growth Center</div></div>
+      </div>
+      <nav id="nav">
+        <a data-view="overview" class="active"><span>◎</span>Overview</a>
+        <a data-view="campaigns"><span>▤</span>Campaigns</a>
+        <a data-view="pipeline"><span>⇶</span>Pipeline</a>
+        <a data-view="cash"><span>₹</span>Cash &amp; Forecast</a>
+        <a data-view="diagnose"><span>⌕</span>Diagnose</a>
+        <a data-view="tasks"><span>✓</span>Tasks &amp; Log</a>
+        <a data-view="data"><span>⛁</span>Data</a>
+      </nav>
+      <div class="side-foot">
+        <div>Built by <b>Korla Vivek Gowtham</b></div>
+        <div>Roll No. 22EC39039</div>
+        <div class="muted">RISA Labs · Growth APM · Challenge B</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="top">
+        <div>
+          <h1 id="view-title">Overview</h1>
+          <div class="sub" id="event-line">Loading…</div>
+        </div>
+        <div class="top-r">
+          <label class="asof">Operating date
+            <input type="date" id="asof" />
+          </label>
+          <div class="quick" id="quick"></div>
+          <span class="pill" id="status-pill">…</span>
+          <button class="btn primary" id="chat-toggle">✦ AI Copilot</button>
+        </div>
+      </header>
+      <div class="legend-bar">
+        <span class="tag src">SOURCE</span> dataset ·
+        <span class="tag sim">SIMULATED</span> seed cash receipts ·
+        <span class="tag asm">ASSUMPTION</span> budgets, terms, forecast ·
+        <span class="tag usr">USER</span> team edits
+      </div>
+      <section id="view" class="view"></section>
+    </main>
+
+    <aside class="chat" id="chat">
+      <div class="chat-h">
+        <div><b>AI Growth Analyst</b><div class="muted small" id="chat-model">Gemini · grounded on live app data</div></div>
+        <div class="chat-hb"><button class="btn ghost small" id="chat-clear" title="New conversation">New</button><button class="btn ghost small" id="chat-close">✕</button></div>
+      </div>
+      <div class="chat-body" id="chat-body"></div>
+      <div class="chat-sugg" id="chat-sugg"></div>
+      <form class="chat-f" id="chat-form">
+        <textarea id="chat-input" rows="2" placeholder="Ask about campaigns, pipeline, cash… e.g. “Why are cold channels not converting?”"></textarea>
+        <button class="btn primary" type="submit" id="chat-send">Send</button>
+      </form>
+    </aside>
+  </div>
+
+  <div class="modal-bg" id="modal-bg"><div class="modal" id="modal"></div></div>
+  <div class="toast" id="toast"></div>
+
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
