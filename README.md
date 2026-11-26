@@ -1,6 +1,5 @@
 # Sponsorship Growth Center — RISA Labs Growth APM (Challenge B)
 
-**Korla Vivek Gowtham **
 Challenge B: *Maximise the sponsorship cash collected before the festival.* City: **Bengaluru**.
 
 | Deliverable | Where |
